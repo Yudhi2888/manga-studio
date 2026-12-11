@@ -1,0 +1,44 @@
+
+# MANGA STUDIO
+
+AI Manga Creator for Android.
+
+## Features
+
+- Manga project management
+- Story editor
+- Storyboard generation
+- Character database
+- Manga panel editor
+- AI image generation connector
+- Local project storage
+- Android APK build
+
+## Technology
+
+- HTML
+- CSS
+- JavaScript
+- Vite
+- Capacitor
+- IndexedDB
+- GitHub Actions
+
+## Build
+
+GitHub Actions automatically builds the Android debug APK.
+
+Open the Actions tab and run:
+
+Build MANGA STUDIO APK
+
+Download the artifact named:
+
+MANGA-STUDIO-APK
+
+## AI
+
+AI image generation requires a compatible
+external provider and API credentials.
+
+The editor does not include unlimited AI credits.
