@@ -1,0 +1,17 @@
+
+{
+  "name": "MANGA STUDIO",
+  "short_name": "MANGA STUDIO",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0c0c14",
+  "theme_color": "#11111b",
+  "description": "AI Manga Creator",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
