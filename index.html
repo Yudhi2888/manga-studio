@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11111b">
+  <title>MANGA STUDIO</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">M</span>
+      <div>
+        <b>MANGA STUDIO</b>
+        <small>AI MANGA CREATOR</small>
+      </div>
+    </div>
+    <button id="newProject">+ Proyek</button>
+  </header>
+
+  <nav class="navigation">
+    <button data-page="home">Beranda</button>
+    <button data-page="story">Cerita</button>
+    <button data-page="characters">Karakter</button>
+    <button data-page="editor">Panel</button>
+    <button data-page="ai">AI Studio</button>
+  </nav>
+
+  <main>
+    <section id="home" class="page active">
+      <h1>Wujudkan ceritamu menjadi manga.</h1>
+      <p>Studio produksi manga digital.</p>
+
+      <div class="card">
+        <h2>Proyek aktif</h2>
+        <div id="projectInfo">
+          Belum ada proyek.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Mulai berkarya</h2>
+        <button id="createProject">
+          Buat proyek baru
+        </button>
+      </div>
+    </section>
+
+    <section id="story" class="page">
+      <h1>Story Studio</h1>
+
+      <label>Judul bab</label>
+      <input id="chapterTitle"
+        placeholder="Bab 1">
+
+      <label>Naskah cerita</label>
+      <textarea id="storyText"
+        rows="10"
+        placeholder="Masukkan cerita..."></textarea>
+
+      <button id="makePanels">
+        Ubah menjadi storyboard
+      </button>
+    </section>
+
+    <section id="characters" class="page">
+      <h1>Character Studio</h1>
+
+      <label>Nama karakter</label>
+      <input id="characterName">
+
+      <label>Deskripsi visual</label>
+      <textarea id="characterDescription"
+        rows="5"
+        placeholder="Rambut, mata, pakaian, dan ciri khas..."></textarea>
+
+      <button id="addCharacter">
+        Simpan karakter
+      </button>
+
+      <div id="characterList"></div>
+    </section>
+
+    <section id="editor" class="page">
+      <h1>Manga Panel Editor</h1>
+      <div id="panelList"></div>
+    </section>
+
+    <section id="ai" class="page">
+      <h1>AI Illustration Studio</h1>
+
+      <p>
+        Masukkan prompt untuk membuat ilustrasi manga.
+      </p>
+
+      <label>AI API Endpoint</label>
+      <input id="aiEndpoint"
+        placeholder="Endpoint penyedia AI">
+
+      <label>API Key</label>
+      <input id="aiKey" type="password">
+
+      <label>Model</label>
+      <input id="aiModel">
+
+      <label>Prompt ilustrasi</label>
+      <textarea id="aiPrompt" rows="6"></textarea>
+
+      <button id="generateAI">
+        Generate Illustration
+      </button>
+
+      <p id="aiStatus"></p>
+      <div id="aiResult"></div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
